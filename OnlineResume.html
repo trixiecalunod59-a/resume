@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trixie C. Calunod | Professional Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff5f8;
+            color: #49333d;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #d96b91;
+            color: white;
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        nav {
+            background: #a9436a;
+            padding: 14px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffdce8;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #eacbd6;
+        }
+
+        h2 {
+            color: #c34f7b;
+            margin-bottom: 12px;
+            border-bottom: 2px solid #f4c2d3;
+            padding-bottom: 5px;
+        }
+
+        .hero {
+            text-align: center;
+            background: #ffe1eb;
+            padding: 40px 20px;
+        }
+
+        .hero h2 {
+            border: none;
+            font-size: 28px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f8d2df;
+            color: #81334f;
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin: 5px 3px;
+            font-size: 13px;
+        }
+
+        .project {
+            background: #fff5f8;
+            border-left: 5px solid #d96b91;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #c34f7b;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            margin-top: 12px;
+        }
+
+        .button:hover {
+            background: #a9436a;
+        }
+
+        footer {
+            background: #a9436a;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 650px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>TRIXIE C. CALUNOD</h1>
+        <p>BS Information Technology Graduate | Aspiring IT Professional</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- HOME -->
+        <section class="hero" id="home">
+            <h2>Hello, I'm Trixie!</h2>
+            <p>
+                A fresh BSIT graduate interested in technology,
+                programming, and providing IT support.
+            </p>
+            <p>
+                Eager to learn, grow, and start my professional career
+                in the IT industry.
+            </p>
+
+            <a href="resume.pdf" class="button" download>
+                Download Resume
+            </a>
+        </section>
+
+        <!-- ABOUT ME -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a fresh graduate of Bachelor of Science in
+                Information Technology from the University of Cebu.
+                I have academic experience in programming, computer
+                systems, and networking. I am eager to apply what
+                I have learned, develop my technical skills, and
+                gain professional experience in the IT field.
+            </p>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+            <h2>Education</h2>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p>University of Cebu – Lapu-Lapu and Mandaue Campus</p>
+            <p>Graduated: 2028 </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <span class="tag">Java</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Object-Oriented Programming</span>
+            <span class="tag">Basic Networking</span>
+            <span class="tag">Windows</span>
+            <span class="tag">Database Fundamentals</span>
+            <span class="tag">Basic Troubleshooting</span>
+            <span class="tag">Technical Documentation</span>
+
+            <h2 style="margin-top: 20px;">Professional Skills</h2>
+
+            <span class="tag">Communication</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Problem-Solving</span>
+            <span class="tag">Time Management</span>
+            <span class="tag">Adaptability</span>
+            <span class="tag">Willingness to Learn</span>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <h2>Academic Projects</h2>
+
+            <div class="project">
+                <h3>♡ Subject To-Do Tracker</h3>
+                <p>
+                    A Java Swing application developed to help
+                    students organize school tasks, track completed
+                    activities, and monitor task progress.
+                </p>
+                <small>Technologies: Java, Java Swing, OOP</small>
+            </div>
+
+            <div class="project">
+                <h3>♡ LACKING: Class-Based Task Tracker</h3>
+                <p>
+                    A proposed mobile-based system designed to
+                    track class tasks, deadlines, scores, and
+                    students' academic progress.
+                </p>
+                <small>Project: System Analysis and Design</small>
+            </div>
+
+            <div class="project">
+                <h3>♡ FurEver Home</h3>
+                <p>
+                    A pet adoption website designed to present
+                    adoptable pets through a simple and user-friendly
+                    layout.
+                </p>
+                <small>Technologies: HTML and CSS</small>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            <p>
+                As a fresh graduate, I am looking for an opportunity
+                to apply my academic knowledge, develop my technical
+                abilities, and gain hands-on experience in the IT industry.
+            </p>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications">
+            <h2>Training and Certifications</h2>
+            <p>
+                KKDAT-Seminar
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contact Me </h2>
+            <p><strong>Email:</strong> trixiecalunod59@gmail.com </p>
+            <p><strong>Phone:</strong> 09857835313 </p>
+            <p><strong>Location:</strong> Cebu, Philippines</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Trixie C. Calunod | 2028 ♡</p>
+    </footer>
+
+</body>
+</html>
